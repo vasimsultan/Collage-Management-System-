@@ -1,0 +1,48 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/VS/.m2/repository/com/mysql/mysql-connector-j/9.4.0/mysql-connector-j-9.4.0.jar;C:/Users/VS/.m2/repository/com/google/protobuf/protobuf-java/4.31.1/protobuf-java-4.31.1.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+17
+-sourcepath
+'C:/Users/VS/Documents/NetBeansProjects/Collage/src/main/java;C:/Users/VS/Documents/NetBeansProjects/Collage/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/VS/Documents/NetBeansProjects/Collage/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Collage 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Collage 1.0-SNAPSHOT API'
+com.vsoft.collage
+C:\Users\VS\.m2\repository\com\mysql\mysql-connector-j\9.4.0\mysql-connector-j-9.4.0.jar = 1766986206833
+C:\Users\VS\.m2\repository\com\google\protobuf\protobuf-java\4.31.1\protobuf-java-4.31.1.jar = 1766986208077
+C:\Users\VS\Documents\NetBeansProjects\Collage\src\main\java = 1766229609793
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\generated-sources\annotations = 1766987189706
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\allclasses-index.html = 1766987213273
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\allpackages-index.html = 1766987213280
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\element-list = 1766987212611
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\help-doc.html = 1766987213388
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\index-all.html = 1766987213368
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\index.html = 1766987213380
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\member-search-index.js = 1766987213306
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\module-search-index.js = 1766987213283
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\overview-tree.html = 1766987213126
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\package-search-index.js = 1766987213288
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\search.html = 1766987213376
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\serialized-form.html = 1766987212906
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\tag-search-index.js = 1766987213312
+C:\Users\VS\Documents\NetBeansProjects\Collage\target\reports\apidocs\type-search-index.js = 1766987213303
